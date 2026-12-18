@@ -7,6 +7,7 @@ Plain static pages, served by a free DigitalOcean App Platform static site built
 - `index.html`: home
 - `overview.html`: overview (with the animated C face)
 - `steps.html`: audio to chart, step by step
+- `membership.html`: where the iPhone app's "Manage membership" link lands (sign in on the web app; cancel on Paddle's page)
 
 The pages are self-contained (images are embedded). The only outside resource is Google Fonts.
 
